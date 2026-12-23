@@ -185,3 +185,11 @@ Yes. CloseBot connects natively to HubSpot, and to other CRMs through a webhook 
 - HighLevel Support Portal, "AI Product Pricing" and "Comparing AI Access Across HighLevel Plans" (both modified Dec 10, 2026), plus HighLevel support articles on Conversation AI channels, setup and appointment booking
 
 *Prices and features verified December 22, 2026. Both vendors change pricing without notice.*
+
+---
+
+## Want it built for you?
+
+**Thrive Media** designs and launches done-for-you websites, CRM pipelines, and AI/SEO systems. If you would rather not set up and migrate the stack yourself, [book a free strategy call with Thrive Media](https://thrivemedia.co/contact?utm_source=github&utm_medium=readme&utm_campaign=diy-to-dfy).
+
+*Thrive Media is the author Chris Lewis's agency. This is a separate done-for-you offer; the affiliate disclosure above still applies to the software links in this guide.*
