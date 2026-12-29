@@ -176,12 +176,12 @@ Yes. CloseBot connects natively to HubSpot, and to other CRMs through a webhook 
 
 ## Sources and references
 
-- CloseBot plans and pricing: https://closebot.com/plans
-- CloseBot affiliate program: https://closebot.com/affiliates
-- CloseBot sales agents: https://closebot.com/features/sales-agents
-- CloseBot vs HighLevel (vendor comparison): https://closebot.com/compare/highlevel-vs-closebot
-- CloseBot docs, Sources: https://docs.closebot.com
-- HighLevel pricing: https://www.gohighlevel.com/pricing
+- CloseBot plans and pricing: https://closebot.com/plans?fpr=chris16
+- CloseBot affiliate program: https://closebot.com/affiliates?fpr=chris16
+- CloseBot sales agents: https://closebot.com/features/sales-agents?fpr=chris16
+- CloseBot vs HighLevel (vendor comparison): https://closebot.com/compare/highlevel-vs-closebot?fpr=chris16
+- CloseBot docs, Sources: https://docs.closebot.com/?fpr=chris16
+- HighLevel pricing: https://www.gohighlevel.com/pricing?fp_ref=thrive-media
 - HighLevel Support Portal, "AI Product Pricing" and "Comparing AI Access Across HighLevel Plans" (both modified Dec 10, 2026), plus HighLevel support articles on Conversation AI channels, setup and appointment booking
 
 *Prices and features verified December 22, 2026. Both vendors change pricing without notice.*
